@@ -24,10 +24,17 @@ bash framework/new-application.sh "Company Name" "Role Title"
 # 4. Deploy that folder (see its generated README), put the URL in your application.
 ```
 
+### Two ways to generate a site
+- **Interactive (easiest):** paste `framework/INTERACTIVE_PROMPT.md` into a fresh Claude Code
+  session. It interviews you step by step, then builds the site. No intake file to fill out.
+- **Batch:** fill in `framework/INTAKE.template.md`, then hand it with `framework/PROMPT.md`
+  to your agent in one shot.
+
 ### The framework files
 - `framework/PLAYBOOK.md`, the philosophy and the nine-section recipe. Start here.
-- `framework/INTAKE.template.md`, the inputs you gather per application.
-- `framework/PROMPT.md`, the master prompt that generates a site from an intake.
+- `framework/INTERACTIVE_PROMPT.md`, a self-contained prompt that interviews you, then builds.
+- `framework/INTAKE.template.md`, the inputs you gather per application (batch mode).
+- `framework/PROMPT.md`, the master prompt that generates a site from a filled intake.
 - `framework/new-application.sh`, scaffolds a new `applications/<slug>/` folder.
 
 ### Why it works (the short version)
